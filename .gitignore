@@ -1,0 +1,29 @@
+# Frontend (Node/Vue)
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/.idea
+frontend/.vscode
+frontend/*.tsbuildinfo
+
+# Backend (Java/Maven/Gradle)
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.properties
+backend/mvnw
+backend/mvnw.cmd
+backend/.gradle/
+backend/build/
+backend/out/
+backend/.idea
+backend/.vscode
+backend/*.iml
+backend/*.log
+
+# OS
+.DS_Store
+Thumbs.db
